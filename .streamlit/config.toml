@@ -1,0 +1,8 @@
+# Streamlit Cloud 运行配置
+[server]
+headless = true
+maxUploadSize = 10
+maxMessageSize = 200
+
+[browser]
+gatherUsageStats = false

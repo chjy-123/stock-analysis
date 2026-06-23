@@ -1,0 +1,35 @@
+# Secrets & environment files
+.env
+*.env.local
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Data cache (regenerated on demand)
+data/daily/
+data/index/
+data/sector/
+data/fundamental/
+*.csv
+*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Streamlit
+streamlit.log
+
+# memory files (not for deployment)
+stock-analysis-full-memory.md
