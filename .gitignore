@@ -30,6 +30,7 @@ Thumbs.db
 
 # Streamlit
 streamlit.log
+streamlit.*.log
 
 # memory files (not for deployment)
 stock-analysis-full-memory.md
